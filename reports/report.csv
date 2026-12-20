@@ -1,0 +1,3 @@
+slot,memory_type,manufacturer,part_number,serial,spd_revision,capacity_mb,module_type,bus_width,ranks,banks,voltage,rows,columns,chip_count,organization,crc_valid
+Slot A,DDR3 SDRAM,SK hynix,SH5641G8FJ8NWRNSQG,039E85,1.2,1536,SO-DIMM,24,1,8,1.35V,12,10,3,1R x8,False
+Slot B,DDR3 SDRAM,SK hynix,SH5641G8FJ8NWRNSQG,039E83,1.2,1536,SO-DIMM,24,1,8,1.35V,12,10,3,1R x8,False
